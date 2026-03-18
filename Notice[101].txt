@@ -1,0 +1,8 @@
+!Notice!
+Payment request!
+
+Apt_number: 101
+Name: Bat
+Fee: 450000
+
+Pay within 15 days.

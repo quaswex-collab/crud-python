@@ -1,0 +1,8 @@
+!Notice!
+Payment request!
+
+Apt_number: 303
+Name: Chinguun
+Fee: 250000
+
+Pay within 15 days.

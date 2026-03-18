@@ -1,0 +1,8 @@
+!Notice!
+Payment request!
+
+Apt_number: 404
+Name: Vladimir
+Fee: 300000
+
+Pay within 15 days.
